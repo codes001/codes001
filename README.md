@@ -1,52 +1,28 @@
-<img src="assets/profile.svg" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Prince Effiong. Software developer and product designer. The future is now.">
+</picture>
 
----
+I'm a frontend web developer and product designer at **TIIDELAB**, based in Abuja, Nigeria. I care about how products feel, not just how they function: clean interfaces, considered motion, and code that ships.
 
-I'm **Prince Effiong** (`@codes001`) — software developer and product designer at **TIIDELAB**.
+I'm open to conversations, collaborations, and product work.
 
-I care about how products feel, not just how they function: clean interfaces, considered motion, and code that ships.
+[Email](mailto:princeeffiong010@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/prince-effiong) &nbsp;·&nbsp; [X](https://twitter.com/_effiong_prince) &nbsp;·&nbsp; [Instagram](https://instagram.com/effiong_prince_) &nbsp;·&nbsp; [GitHub](https://github.com/codes001)
 
-> Frontend web developer. The future is now.
+### Frontend
 
-| | |
-|---|---|
-| **Building with** | React, Next.js, Vue, Node — plus Figma, Illustrator, Photoshop |
-| **Based in** | Abuja, Nigeria |
-| **Open to** | conversations, collaborations, and product work |
-| **Mail** | [princeeffiong010@gmail.com](mailto:princeeffiong010@gmail.com) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Cvue%2Credux%2Ctailwind%2Cbootstrap&theme=dark"><img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Cvue%2Credux%2Ctailwind%2Cbootstrap&theme=light" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Redux, Tailwind CSS, Bootstrap"></picture>
 
----
+### Backend and data
 
-**Connect**
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb&theme=light" height="40" alt="Node.js, Express, MongoDB"></picture>
 
-[![Email](https://img.shields.io/badge/Email-14B8A6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princeeffiong010@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/_effiong_prince)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-effiong)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/effiong_prince_)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codes001)
+### Design and tools
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=dark"><img src="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=light" height="40" alt="Figma, Photoshop, Illustrator, Git, Postman"></picture>
 
-**Stack**
+### GitHub
 
-**Frontend**  
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,redux,tailwind,bootstrap)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codes001&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codes001&theme=github" width="49%" alt="GitHub stats: stars, commits, pull requests and issues"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codes001&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codes001&theme=github" width="49%" alt="Top languages by repository"></picture>
 
-**Backend and data**  
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb)
-
-**Design and tools**  
-![Design](https://skillicons.dev/icons?i=figma,ps,ai,git,postman)
-
----
-
-**GitHub**
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=codes001&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&ring_color=14B8A6)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=codes001&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9)
-
----
-
-*Thanks for dropping by. Let's build the future.*
-
-Prince Effiong · Software Developer · Product Designer
+Thanks for dropping by. Let's build the future.
