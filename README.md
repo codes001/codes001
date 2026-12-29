@@ -21,13 +21,17 @@ I'm open to conversations, collaborations, and product work.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/backend-dark.svg"><img src="assets/backend-light.svg" alt="Backend and data"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb&theme=light" height="40" alt="Node.js, Express, MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb%2Cmysql%2Cpostgres&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cmongodb%2Cmysql%2Cpostgres&theme=light" height="40" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL"></picture>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/design-dark.svg"><img src="assets/design-light.svg" alt="Design and tools"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=dark"><img src="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=light" height="40" alt="Figma, Photoshop, Illustrator, Git, Postman"></picture>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/joke-dark.svg"><img src="assets/joke-light.svg" alt="Code joke"></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/games-dark.svg"><img src="assets/games-light.svg" alt="Game development"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=godot%2Crobloxstudio&theme=dark"><img src="https://skillicons.dev/icons?i=godot%2Crobloxstudio&theme=light" height="40" alt="Godot, Roblox Studio"></picture>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/joke-dark.svg"><img src="assets/joke-light.svg" alt="Code humor"></picture>
 
 > Two CSS properties walk into a bar.
 >
