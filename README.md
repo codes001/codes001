@@ -7,7 +7,13 @@ I'm a frontend web developer and product designer based in Abuja, Nigeria. I car
 
 I'm open to conversations, collaborations, and product work.
 
-[Email](mailto:princeeffiong010@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/prince-effiong) &nbsp;·&nbsp; [X](https://twitter.com/_effiong_prince) &nbsp;·&nbsp; [Instagram](https://instagram.com/effiong_prince_) &nbsp;·&nbsp; [GitHub](https://github.com/codes001)
+<p>
+<a href="mailto:princeeffiong010@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" height="40" alt="Email"></a>
+<a href="https://linkedin.com/in/prince-effiong"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="40" height="40" alt="LinkedIn"></a>
+<a href="https://twitter.com/_effiong_prince"><img src="assets/x-dark.svg" width="40" height="40" alt="X"></a>
+<a href="https://instagram.com/effiong_prince_"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="40" height="40" alt="Instagram"></a>
+<a href="https://github.com/codes001"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" height="40" alt="GitHub"></a>
+</p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/frontend-dark.svg"><img src="assets/frontend-light.svg" alt="Frontend"></picture>
 
@@ -20,6 +26,12 @@ I'm open to conversations, collaborations, and product work.
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/design-dark.svg"><img src="assets/design-light.svg" alt="Design and tools"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=dark"><img src="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Cgit%2Cpostman&theme=light" height="40" alt="Figma, Photoshop, Illustrator, Git, Postman"></picture>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/joke-dark.svg"><img src="assets/joke-light.svg" alt="Code joke"></picture>
+
+> Two CSS properties walk into a bar.
+>
+> A barstool in a completely different bar falls over.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" alt="GitHub"></picture>
 
